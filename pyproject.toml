@@ -1,0 +1,30 @@
+[project]
+name = "snarf"
+version = "0.1.0"
+description = "IRC bot named snarf"
+readme = "README.md"
+keywords = ["irc", "bot", "youtube", "rehosting", "currency", "base64"]
+authors = [
+    { name = "dotflac", email = "dotflac@tuta.io" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "httpx>=0.28.1",
+]
+
+[project.urls]
+Homepage = "https://github.com/dotflac/snarf"
+Repository = "https://github.com/dotflac/snarf.git"
+
+[project.scripts]
+snarf = "snarf.bot:main"
+
+[build-system]
+requires = ["uv_build>=0.10.10,<0.11.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.7",
+    "ty>=0.0.24",
+]
